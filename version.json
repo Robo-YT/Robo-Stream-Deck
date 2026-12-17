@@ -1,7 +1,7 @@
 {
   "version": "1.1.0",
   "url": "https://github.com/Robo-YT/Robo-Stream-Deck/releases/latest/download/ROBO-Deck-Setup.exe",
-  "notes": "v1.1.0: Camera Frame overlay (13 designs incl. 5 Pro SVG/CSS), Live YouTube Chat (10 chat styles), Top Supporters Leaderboard (Total vs Highest mode), Now Playing (Windows Media), 20 global widget styles, OBS Quick Actions Bar (with device filters & source picker), Live Draft Preview, Add-to-Unlock, QR Avatar/Animation rotators, Show/Hide Cards, Refresh All Widgets, and auto-stop + OBS cleanup checkbox on uninstall.",
-  "sha256": "dd7f2d57fca05d62ba2308c2c5787538daab28aaa231106cb5b9e444123adf3d",
-  "sizeBytes": 40464641
+  "notes": "v1.1.0: Camera Frame overlay (13 designs incl. 5 Pro SVG/CSS), Live YouTube Chat (10 chat styles + red dot toggle), Top Supporters Leaderboard (Total vs Highest mode), Now Playing (Windows Media), 20 global widget styles, Info Ticker pill toggle, Social Badge repeat delay, OBS Quick Actions Bar (with device filters & source picker), Live Draft Preview, Add-to-Unlock, QR Avatar/Animation rotators, Show/Hide Cards, Refresh All Widgets, 22s auto-live detection, timer stability fixes, and auto-stop + OBS cleanup checkbox on uninstall.",
+  "sha256": "94307db5fc60f4e873c5fe0c8734246578c50c4e4fdb4e93b3f6757b7f5324b0",
+  "sizeBytes": 40468560
 }
