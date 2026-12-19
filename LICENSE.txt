@@ -1,0 +1,17 @@
+ROBO STREAM DECK - End User License Agreement (EULA)
+===================================================
+
+By installing or using ROBO STREAM DECK ("the Software"), you agree to the following terms:
+
+1. LICENSE
+   You are granted a free, non-exclusive license to install and use the Software on your Windows PC for personal streaming and OBS Studio customization.
+
+2. LOCAL DATA & PRIVACY
+   All settings, API keys, OAuth tokens, uploaded QR codes, and alert sounds are stored strictly locally on your computer inside %APPDATA%\ROBO-Deck\.
+   No personal data or API credentials are transmitted to any third party other than Google/YouTube APIs that you explicitly configure.
+
+3. OBS STUDIO BACKUPS
+   When auto-backup is selected during installation, a copy of your existing OBS Studio settings and scenes is saved outside the OBS installation folder at %LOCALAPPDATA%\ROBO-Deck\obs-backups\ so uninstalling OBS or this Software will not remove it.
+
+4. WARRANTY DISCLAIMER
+   The Software is provided "AS IS" without warranty of any kind. Always keep backups of important stream scenes and configurations.
